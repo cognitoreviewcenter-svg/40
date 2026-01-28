@@ -1,0 +1,281 @@
+/* =====================
+   Global Reset & Fonts
+===================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #ece8e8;
+    color: #333;
+    cursor: url('pics/hand2.png') 32 32, auto;
+}
+
+body.dark-mode {
+    background-color: #2b2727;
+    color: #e0e0e0;
+}
+
+/* =====================
+   Headings
+===================== */
+h1 {
+    font-family: 'Bodoni Moda', serif;
+    font-weight: bold;
+}
+
+h2 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 700;
+    color: #f39c12;
+    font-size: 4em;
+}
+
+h3 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 700;
+    color: #f39c12;
+    font-size: 4em;
+}
+
+/* =====================
+   Header & Navigation
+===================== */
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px;
+    height: 25vh;
+    margin-bottom: 30px;
+}
+
+header .logo-container {
+    display: flex;
+    align-items: center;
+}
+
+header .logo {
+    width: 200px;
+    margin-right: 100px;
+}
+
+header h1 {
+    font-size: 4em;
+    margin: 0;
+    color: #070707;
+}
+
+nav ul {
+    list-style: none;
+    text-align: center;
+    margin-top: 10px;
+}
+
+nav ul li {
+    display: inline;
+    margin: 0 15px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.2em;
+    color: #0a0a0a;
+}
+
+nav ul li a:hover {
+    color: #f1c40f;
+}
+
+body.dark-mode header {
+    background-color: #f3efef;
+}
+
+/* =====================
+   Section Titles
+===================== */
+.review-courses-title {
+    font-family: 'Bodoni Moda', serif;
+    font-weight: bold;
+    font-size: 6rem;
+    letter-spacing: 5px;
+    text-transform: uppercase;
+    color: #f39c12;
+    text-shadow: 3px 3px 10px rgba(0,0,0,0.4);
+    margin: 30px 0;
+}
+
+/* =====================
+   Carousel
+===================== */
+#imageCarousel {
+    margin: 0 auto;
+    max-width: 90%;
+}
+
+.carousel-item img {
+    width: 100%;
+    max-height: 600px;
+    object-fit: cover;
+}
+
+/* =====================
+   Cards
+===================== */
+.card {
+    border: none;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.card-img-top {
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.card-body {
+    padding: 20px;
+}
+
+.card-title {
+    font-size: 1.25rem;
+    font-weight: bold;
+    color: #f39c12;
+    text-align: center;
+}
+
+.card-text {
+    font-size: 1rem;
+    text-align: center;
+    color: #555;
+}
+
+.card-link {
+    text-decoration: none;
+}
+
+body.dark-mode .card {
+    background-color: #333;
+    border: 1px solid #444;
+    color: #e0e0e0;
+}
+
+body.dark-mode .card-title {
+    color: #f1c40f;
+}
+
+/* =====================
+   Testimonials
+===================== */
+.testimonials {
+    background-color: #fff;
+    padding: 2rem 1rem;
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgb(0 0 0 / 10%);
+    margin-bottom: 3rem;
+}
+
+.testimonial-card {
+    background: #f0f0f0;
+    border-radius: 10px;
+    padding: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+.testimonial-card p {
+    font-style: italic;
+    font-size: 1.2rem;
+    color: #000;
+}
+
+/* =====================
+   Footer
+===================== */
+footer {
+    text-align: center;
+    background-color: #333;
+    color: white;
+    padding: 10px 0;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
+
+body.dark-mode footer {
+    background-color: #222;
+}
+
+/* ===============================
+   MOBILE RESPONSIVENESS (FIX)
+=============================== */
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        height: auto;
+        text-align: center;
+    }
+
+    header .logo {
+        width: 140px;
+        margin: 0 0 10px 0;
+    }
+
+    header h1 {
+        font-size: 2rem;
+        line-height: 1.2;
+    }
+
+    h2, h3 {
+        font-size: 2rem;
+        text-align: center;
+    }
+
+    .review-courses-title {
+        font-size: 2.2rem;
+        letter-spacing: 2px;
+        margin: 15px 0;
+    }
+
+    #imageCarousel {
+        max-width: 100%;
+    }
+
+    .carousel-item img {
+        max-height: 280px;
+    }
+
+    .card-title {
+        font-size: 1.3rem;
+    }
+
+    .card-text {
+        font-size: 0.9rem;
+    }
+}
+
+/* Small phones */
+@media (max-width: 480px) {
+
+    header h1 {
+        font-size: 1.6rem;
+    }
+
+    .review-courses-title {
+        font-size: 1.8rem;
+    }
+
+    h2, h3 {
+        font-size: 1.6rem;
+    }
+}
